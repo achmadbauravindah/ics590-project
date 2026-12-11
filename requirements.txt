@@ -1,0 +1,16 @@
+# Install CUDA-compatible torch and torchvision for your platform first.
+albumentations==2.0.8
+numpy
+pandas
+scipy
+opencv-python-headless
+Pillow
+matplotlib
+tqdm
+ipython
+jupyter
+nbformat
+einops
+packaging
+ninja
+# The notebook cells install the model-specific SAM and Mamba dependencies.
