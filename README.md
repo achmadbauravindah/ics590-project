@@ -95,15 +95,3 @@ os.environ['BUS_A1_REFERENCE_RUN'] = '/path/to/A1/timestamped/run'
 ```
 
 Without these variables, D1 still runs and exports its own metrics; reference comparisons are omitted. Do not compare single-fold pilot results with extended five-fold means as if the training protocols were identical.
-
-## Portability changes and verification
-
-- Personal Drive paths removed; optional mount and configurable repository/workspace paths added.
-- Original research architecture, loss, optimization, training and evaluation code retained; only setup, input/output/cache paths, preliminary archive-path safety and optional reference-analysis wiring changed.
-- Notebook outputs and transient metadata cleared. SHA-256 hashes record original and distributed notebook versions.
-- All nine research notebooks were schema-validated and their Python code cells syntax-checked (excluding IPython shell/magic directives). The CPU real-image demonstration ran through D0, D1, D2, D3 and the A1-style variant with one epoch per model; D2 had eligible foreground/background cells and exercised its auxiliary loss.
-- The eight-image CPU demonstration was executed; full BUS-BRA/BUSI training and GPU end-to-end reproduction were not performed as part of packaging. The demonstration outputs are not paper results. The included manifests are original experimental records; verify their redistribution permissions before making this repository public.
-
-## Attribution and publication
-
-Cite the original DSATNet, CMT-BUSNet, SAM, Swin Transformer V2, BUS-BRA and BUSI publications as appropriate. This repository bundles only the eight demo image/mask pairs, not full dataset archives or pretrained weights. The notebook and `demo/data/` include dataset citations, the BUS-BRA permission notice and original file hashes. If BUSI image redistribution permission is not confirmed, remove `demo/data/external/`, clear executed outputs, and use `DATA_SOURCE = "archives"` with both original ZIP archives obtained separately. The notebook contains no embedded image bytes. Changing the data source alone does not remove files from Git history. Third-party dependencies retain their own licenses. The project author should confirm code ownership and select a repository license before public redistribution; no license for the author's research code is assigned by this package. For course submission, share the actual repository URL with the instructor after reviewing contents and permissions.
